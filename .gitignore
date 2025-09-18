@@ -1,0 +1,16 @@
+# Visual Studio cache
+.vs/
+
+# Build results
+bin/
+obj/
+
+# User/temporary files
+*.user
+*.suo
+*.cache
+*.log
+*.vsidx
+
+# VS Code
+.vscode/
